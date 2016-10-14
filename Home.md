@@ -1,1 +1,1 @@
-Welcome to the clases wiki!
+Bienvenidos a esta Wiki!
